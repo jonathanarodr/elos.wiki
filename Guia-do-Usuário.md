@@ -4,7 +4,7 @@ Elos é um microframework web desenvolvido na linguagem Java no qual possui como
 Após ter [configurado o Elos](https://github.com/jonathanarodr/elos#instalacao) em seu projeto, veja abaixo a documentação completa de sua versão mais recente:
 
 * Guia do Usuário
-    * [Logging](#logging)
+    * [[Logging|logging]]
     * [Helpers](#helpers)
     * [FileSystem](#filesystem)
     * [Mail](#mail)
