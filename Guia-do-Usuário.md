@@ -5,12 +5,12 @@ Após ter [configurado o Elos](https://github.com/jonathanarodr/elos#instalacao)
 
 * Guia do Usuário
     * [[Logging|logging]]
-    * [Helpers](#helpers)
-    * [FileSystem](#filesystem)
-    * [Mail](#mail)
-    * [Route](#route)
-    * [Validation](#validation)
-    * [Serialization](#serialization)    
-    * [ORM](#orm)
-    * [Aeon](#aeon)
-    * [Socialite](#socialite)
+    * [[Helpers|helpers]]
+    * [[FileSystem|filesystem]]
+    * [[Mail|mail]]
+    * [[Route|route]]
+    * [[Validation|validation]]
+    * [[Serialization|serialization]]    
+    * [[ORM|orm]]
+    * [[Aeon|aeon]]
+    * [[Socialite|socialite]]
