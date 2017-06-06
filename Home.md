@@ -1,2 +1,2 @@
 # Elos
-**Elos é um microframework criado na linguagem Java para facilitar o desenvolvimento de aplicações web.**
+Elos é um microframework web desenvolvido na linguagem Java no qual possui como principal objetivo simplificar a escrita de códigos complexos em rotinas simples de fácil compreensão tornando o desenvolvimento Java algo mais produtivo e agradável.
